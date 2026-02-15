@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Energy Club | Powering the Future</title>
+<link rel="stylesheet" href="style.css">
+
+<!-- Particles.js CDN -->
+<script src="https://cdn.jsdelivr.net/npm/particles.js"></script>
+</head>
+
+<body>
+
+<!-- Particle Background -->
+<div id="particles-js"></div>
+
+<!-- Navigation -->
+<nav>
+    <div class="logo">⚡ Energy Club</div>
+    <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+    <ul id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="quiz.html">Quiz</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="join.html">Join</a></li>
+        <li><a href="core.html">Core</a></li>
+    </ul>
+</nav>
+
+<!-- Hero Section -->
+<section class="hero">
+
+    <div class="hero-content">
+        <h1 class="glow-text">Powering The Future With Clean Energy</h1>
+        <p>
+            Energy Club is a next-generation innovation hub promoting
+            renewable technology, sustainability and smart energy solutions.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="join.html" class="btn-primary">Join Us</a>
+            <a href="events.html" class="btn-secondary">Explore Events</a>
+        </div>
+
+        <!-- Custom Hyperlink Space -->
+        <p class="custom-link">
+            <a href="#">Add Your Custom Hyperlink Here</a>
+        </p>
+    </div>
+
+</section>
+
+<!-- News Card Section -->
+<section class="news-section">
+    <h2>Latest Updates</h2>
+
+    <div class="news-grid">
+        <div class="news-card glow-card">
+            <h3>Solar Tech Workshop</h3>
+            <p>Hands-on renewable energy innovation training.</p>
+            <a href="#">Read More</a>
+        </div>
+
+        <div class="news-card glow-card">
+            <h3>Energy Hackathon 2026</h3>
+            <p>Build sustainable tech solutions with experts.</p>
+            <a href="#">Read More</a>
+        </div>
+
+        <div class="news-card glow-card">
+            <h3>National Energy Quiz</h3>
+            <p>Compete and win exciting innovation prizes.</p>
+            <a href="#">Read More</a>
+        </div>
+    </div>
+</section>
+
+<!-- Advanced Glowing Popup -->
+<div class="popup-overlay" id="popup">
+    <div class="popup-box glow-card">
+        <span class="close-btn" onclick="closePopup()">×</span>
+        <h3>⚡ Innovation Camp Live!</h3>
+        <p>Register now for our flagship renewable energy bootcamp.</p>
+        <a href="events.html" class="btn-primary">Register Now</a>
+    </div>
+</div>
+
+<script>
+    function toggleMenu() {
+        document.getElementById("nav-links").classList.toggle("active");
+    }
+
+    window.onload = function () {
+        setTimeout(() => {
+            document.getElementById("popup").classList.add("show");
+        }, 1500);
+    };
+
+    function closePopup() {
+        document.getElementById("popup").classList.remove("show");
+    }
+
+    /* Particles Config */
+    particlesJS("particles-js", {
+        particles: {
+            number: { value: 80 },
+            color: { value: "#00f5d4" },
+            shape: { type: "circle" },
+            opacity: { value: 0.5 },
+            size: { value: 3 },
+            line_linked: {
+                enable: true,
+                distance: 150,
+                color: "#00f5d4",
+                opacity: 0.4,
+                width: 1
+            },
+            move: { enable: true, speed: 2 }
+        }
+    });
+</script>
+
+</body><!-- Animated Particles Background -->
+<div class="particles">
+    <span></span><span></span><span></span><span></span><span></span>
+    <span></span><span></span><span></span><span></span><span></span>
+</div>
+
+</html>
